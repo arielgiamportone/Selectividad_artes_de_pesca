@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: dataset
+title: "Fishing gear selectivity: logistic selectivity curves for trawl codends and sorting grids (Excel Solver)"
+abstract: >-
+  Excel workbook that fits logistic selectivity curves by maximum likelihood with Solver for a covered codend,
+  the FLEXIGRID and DEJUPA sorting grids and a tangon trawl with grid, reporting L25, L50, L75 and the selection range.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+license: MIT
+repository-code: "https://github.com/arielgiamportone/Selectividad_artes_de_pesca"
+keywords:
+  - "fisheries science"
+  - "fishing gear selectivity"
+  - "logistic model"
+  - "bycatch reduction"
+  - "Excel Solver"
+preferred-citation:
+  type: article
+  title: "Optimizando la sostenibilidad pesquera: explorando la selectividad artificial"
+  authors:
+    - family-names: Giamportone
+      given-names: Ariel Luján
+      orcid: "https://orcid.org/0009-0000-1607-9743"
+  year: 2024
+  doi: "10.13140/RG.2.2.10439.06562"
+  notes: "Preprint (ResearchGate)"
